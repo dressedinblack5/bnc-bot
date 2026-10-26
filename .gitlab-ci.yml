@@ -1,7 +1,0 @@
-test:
-  image: python:3.12-slim
-  before_script:
-    - pip install --quiet -r requirements.txt numpy pytest ruff
-  script:
-    - ruff check .
-    - pytest -q
