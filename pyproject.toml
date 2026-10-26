@@ -1,0 +1,20 @@
+[project]
+name = "bnc-bot"
+version = "0.1.0"
+description = "Bot de trading spot para Binance (solo cripto)"
+requires-python = ">=3.12"
+dependencies = ["ccxt>=4.4.0", "pandas>=2.0"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.basedpyright]
+typeCheckingMode = "basic"
+
+[tool.pytest.ini_options]
+addopts = "-v --tb=short"
+testpaths = ["tests"]

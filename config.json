@@ -1,0 +1,42 @@
+{
+  "exchange": "binance",
+  "market_type": "spot",
+  "testnet": true,
+  "dry_run": true,
+  "pairs": ["BTC/USDT", "ETH/USDT"],
+  "timeframe": "1h",
+  "strategy": "TrendATR",
+  "strategy_params": {
+    "ema_fast": 20,
+    "ema_slow": 50,
+    "ema_regime": 200,
+    "adx_min": 20.0,
+    "rsi_max": 70.0,
+    "atr_stop_mult": 2.0,
+    "atr_trail_mult": 3.0,
+    "minimal_roi": 0.02,
+    "trailing_trigger": 0.01,
+    "exit_mode": "ema_cross",
+    "regime_filter": false,
+    "vol_window": 200,
+    "vol_high": 0.8
+  },
+  "risk": {
+    "risk_per_trade": 0.01,
+    "max_position_pct": 0.30,
+    "max_open_trades": 2,
+    "daily_loss_limit": 0.05,
+    "amount_reserve_pct": 0.05,
+    "min_notional_usdt": 10.0
+  },
+  "fees": {
+    "taker": 0.001,
+    "bnb_discount": false,
+    "slippage_bps": 5
+  },
+  "dry_run_wallet": 1000.0,
+  "poll_seconds": 30,
+  "state_file": "state.json",
+  "api_key": "",
+  "api_secret": ""
+}
